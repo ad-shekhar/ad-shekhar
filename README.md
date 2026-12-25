@@ -166,7 +166,7 @@ Code is a big part of what I do, but not the whole story.
 
   <!-- Dynamically generated using GitHub Actions + GitHub GraphQL API -->
   <img
-    src="https://raw.githubusercontent.com/ad-shekhar/ad-shekhar/main/assets/total-contributions.svg?v=1798178294"
+    src="https://raw.githubusercontent.com/ad-shekhar/ad-shekhar/main/assets/total-contributions.svg?v=1798206269"
     alt="Aditya Shekhar - Total GitHub Contributions"
     width="75%"
   />
